@@ -1,0 +1,244 @@
+.threats-intro {
+    text-align: center;
+    padding: 50px 20px;
+}
+.threats-intro-icon img{
+    width: 60px;
+    height: 60px;
+    margin-bottom: 15px;
+}
+.threats-intro h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+.threats-intro p {
+    margin: 0 auto;
+    max-width: 650px;
+
+    color: var(--muted-text);
+}
+.threats-categories {
+    margin-bottom: 50px;
+}
+.threats-categories h2 {
+    font-size: 26px;
+    margin-bottom: 25px;
+}
+.threats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+.threat-card {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 25px;
+    text-align: left;
+    cursor: pointer;
+    font-family: inherit;
+
+    color: var(--text);
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+
+    transition: transform 0.3s ease,
+                border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+.threat-card-title {
+    font-size: 20px;
+    font-weight: bold;
+}
+.threat-card-description {
+    font-size: 15px;
+    color: var(--muted-text);
+}
+.threat-card-link {
+    font-size: 14px;
+    font-weight: bold;
+    color: var(--accent);
+}
+.threat-section {
+    display: none;
+    gap: 25px;
+    padding: 30px;
+
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+}
+.threat-heading {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.threat-heading h2 {
+    font-size: 26px;
+}
+.threat-heading p {
+    color: var(--muted-text);
+}
+.threat-description p {
+    margin-top: 10px;
+}
+.threat-details {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 10px;
+}
+.warning-signs {
+    padding: 20px;
+
+    border-radius: 20px;
+    background-color: var(--background);
+}
+.protection-tips h3 {
+    color: var(--success);
+}
+.warning-signs h3 {
+    color: var(--warning);
+}
+.protection-tips {
+    padding: 20px;
+
+    border-radius: 20px;
+    background-color: var(--background);
+}
+.threat-details ul {
+    padding-left: 20px;
+    margin-top: 10px;
+}
+.threat-details li {
+    margin-bottom: 10px;
+}
+.threat-example {
+    padding: 20px;
+
+    border-radius: 10px;
+    background-color: var(--background);
+}
+.threat-example h3  {
+    color: var(--accent);
+}
+.threat-example p {
+    margin-top: 10px;
+}
+.threat-section.active {
+    display: flex;
+    flex-direction: column;
+    animation: fadeIn 0.3s ease;
+}
+.threat-card.active {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 1px var(--accent);
+}
+.threat-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px var(--card-shadow);
+}
+.threat-progress {
+    margin-bottom: 20px;
+}
+.threat-progress p {
+    font-size: 14px;
+    color: var(--muted-text);
+    margin-bottom: 10px;
+}
+#progress-fill {
+    width: 25%;
+    height: 100%;
+    background-color: var(--accent);
+    border-radius: 10px;
+
+    transition: width 0.3s ease;
+}
+.threat-navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-top: 25px;
+}
+.threat-navigation button {
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease,
+                border-color 0.3s ease,
+                transform 0.3s ease;
+}
+#prev-threat {
+    background-color: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+}
+#prev-threat:hover:not(:disabled) {
+    border-color: var(--accent);
+    transform: translateX(-3px);
+}
+#next-threat {
+    background-color: var(--accent);
+    color: var(--background);
+    border: 1px solid var(--accent);
+}
+#next-threat:hover {
+    transform: translateX(3px);
+}
+.threat-navigation button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+@media (max-width: 600px) {
+    .threats-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .threat-navigation button {
+        flex: 1;
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    .threat-details {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .threat-section {
+        padding: 15px;
+        gap: 20px;
+    }
+
+    .warning-signs,
+    .protection-tips,
+    .threat-example {
+        padding: 15px;
+    }
+
+    .threats-intro {
+        padding: 30px 10px;
+    }
+
+    .threat-card {
+        padding: 20px;
+    }
+
+    .threats-intro h1 {
+        font-size: 28px;
+    }
+
+    .threat-heading h2 {
+        font-size: 22px;
+    }
+
+    .threat-section h3 {
+        font-size: 18px;
+    }
+}

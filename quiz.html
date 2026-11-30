@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>	Cyber Threats – Quiz</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/quiz.css">
+    <script src="javascript/script.js" defer></script>    
+    <script src="javascript/quiz.js" defer></script>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">
+            <img src="images/logo.svg" alt="Αρχική σελίδα">
+        </a>
+        <nav>
+            <a href="threats.html">Απειλές</a>
+            <a href="quiz.html">Quiz</a>
+        </nav>
+        <button id="theme-toggle" type="button">
+            Light Mode
+        </button>
+    </header>
+    <main>
+        <section class="quiz-intro">
+            <div class="quiz-intro-icon">
+                <img src="images/quiz.svg" alt="">
+            </div>
+            <h1>Quiz γνώσεων</h1>
+            <p>
+                Δοκίμασε τις γνώσεις σου στην κυβερνοασφάλεια
+                και ανακάλυψε σε ποιες ενότητες χρειάζεσαι
+                περισσότερη εξάσκηση.
+            </p>
+        </section>
+        <div class="quiz-progress">
+            <p id="quiz-progress-text">
+                Ερώτηση 1 από 12
+            </p>
+            <div class="progress-bar">
+                <div id="quiz-progress-fill"></div>
+            </div>
+        </div>
+        <form id="quiz-form">
+            <div class="quiz-question active" data-category="social-engineering" data-correct="b" 
+                    data-explanation="Σε αντίθεση με το μαζικό phishing, το spear phishing στοχεύει συγκεκριμένα άτομα ή ομάδες και αξιοποιεί προσωπικές πληροφορίες ώστε να φαίνεται πιο αξιόπιστο.">
+                    <h2>Ποιο είναι το βασικό χαρακτηριστικό που ξεχωρίζει το spear phishing από το συνηθισμένο, μαζικό phishing;</h2>
+                    <div class="quiz-options">
+                        <label class="quiz-option">
+                            <input type="radio" name="q1" value="a">
+                            <span>Στέλνεται πάντα μόνο μέσω τηλεφωνικών κλήσεων και ποτέ με email ή μηνύματα.</span>
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q1" value="b">
+                            <span>Είναι στοχευμένο σε συγκεκριμένο άτομο ή ομάδα και προσαρμόζεται με πληροφορίες που έχουν συλλεχθεί.</span>
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q1" value="c">
+                            <span>Δεν ζητά ποτέ ευαίσθητα δεδομένα και δεν περιέχει συνδέσμους.</span>
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q1" value="d">
+                            <span>Βασίζεται αποκλειστικά σε τεχνικά ελαττώματα του λειτουργικού συστήματος και όχι στη χειραγώγηση.</span>
+                        </label>
+                    </div>
+            </div>
+            <div class="quiz-question" data-category="social-engineering" data-correct="b"
+                data-explanation="Η κοινωνική μηχανική στοχεύει κυρίως στον ανθρώπινο παράγοντα, εκμεταλλευόμενη την ψυχολογία, την εμπιστοσύνη και τα ανθρώπινα λάθη.">
+                <h2>Γιατί η κοινωνική μηχανική περιγράφεται μερικές φορές ως «ανθρώπινο χάκινγκ»;</h2>
+                <div class="quiz-options">
+                    <label class="quiz-option">
+                        <input type="radio" name="q2" value="a">
+                        <span>Βασίζεται στην ιδέα ότι το θύμα έχει έναν αδύναμο κωδικό πρόσβασης.</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q2" value="b">
+                        <span>Επειδή στοχεύει κυρίως σε ανθρώπινες αντιδράσεις και λάθη</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q2" value="c">
+                        <span>Επειδή συμβαίνει μόνο όταν ο χρήστης δεν έχει ενεργοποιήσει το antivirus.</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q2" value="d">
+                        <span>Επειδή αφορά αποκλειστικά επιθέσεις σε δημόσια δίκτυα Wi-Fi.</span>
+                    </label>
+                </div>
+            </div>
+            <div class="quiz-question" data-category="social-engineering" data-correct="a"
+                data-explanation="Η δημιουργία τεχνητής χρονικής πίεσης δυσκολεύει το θύμα να σκεφτεί ψύχραιμα. Οι νόμιμες υπηρεσίες δεν ζητούν από τους χρήστες να αποκαλύψουν τον κωδικό πρόσβασής τους μέσω τηλεφώνου ή μηνύματος.">
+                <h2>Ένας «εκπρόσωπος της γραμματείας» μας παίρνει τηλέφωνο και μας λέει ότι λόγω αναβάθμισης θα διαγραφούν οι 
+                    δηλώσεις μαθημάτων μας σε 15 λεπτά, εκτός αν του πούμε τώρα τον κωδικό του φοιτητικού 
+                    μας λογαριασμού για να τις «κλειδώσει». Ποιο στοιχείο δείχνει καθαρά ότι πρόκειται για κοινωνική μηχανική;
+                </h2>
+                <div class="quiz-options">
+                    <label class="quiz-option">
+                        <input type="radio" name="q3" value="a">
+                        <span>Ο συνδυασμός τεχνητού πανικού, χρονικής πίεσης και αιτήματος για τον κωδικό πρόσβασής σου.</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q3" value="b">
+                        <span>Το ότι η επικοινωνία έγινε τηλεφωνικά αντί μέσω email.</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q3" value="c">
+                        <span>το πανεπιστήμιο δεν ενημερώνει τους φοιτητές για τεχνικά προβλήματα.</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q3" value="d">
+                        <span>Ο καλών προσπαθεί να εντοπίσει τεχνικό κενό ασφαλείας στο δίκτυο του πανεπιστημίου μέσω της τηλεφωνικής γραμμής σου.</span>
+                    </label>
+                </div>
+            </div>
+            <div class="quiz-question" data-category="malware" data-correct="a"
+                data-explanation="Ένα Trojan παρουσιάζεται ως νόμιμο ή χρήσιμο λογισμικό, εξαπατώντας τον χρήστη ώστε να το εμπιστευτεί και να το εκτελέσει.">
+                <h2>Ποιο είναι το βασικό χαρακτηριστικό ενός Trojan;</h2>
+                <div class="quiz-options">
+                    <label class="quiz-option">
+                        <input type="radio" name="q4" value="a">
+                        <span>Παρουσιάζεται ως χρήσιμο ή ακίνδυνο λογισμικό, ενώ είναι κακόβουλο.</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q4" value="b">
+                        <span>Περιορίζεται στο να κλειδώνει αρχεία και να ζητά λύτρα.</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q4" value="c">
+                        <span>Λειτουργεί μόνο σε δίκτυα χωρίς κρυπτογράφηση.</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q4" value="d">
+                        <span>Καταγράφει αποκλειστικά τις κινήσεις του ποντικιού.</span>
+                    </label>
+                </div>
+            </div>
+            <div class="quiz-question" data-category="malware" data-correct="c"
+                data-explanation="Το κακόβουλο φορτίο (payload) μπορεί να εκτελεστεί αθόρυβα στο παρασκήνιο, ακόμη και αν το πρόγραμμα που κατέβασε ο χρήστης εμφανίσει σφάλμα ή δεν λειτουργήσει σωστά.">
+                <h2>Κατεβάζεις ένα «σπασμένο» πρόσθετο για πρόγραμμα επεξεργασίας. 
+                    Ακόμα κι αν το πρόσθετο κρασάρει και δεν ανοίξει ποτέ σωστά, 
+                    γιατί παραμένει υπαρκτός ο κίνδυνος για τους λογαριασμούς σου;
+                </h2>
+                <div class="quiz-options">
+                    <label class="quiz-option">
+                        <input type="radio" name="q5" value="a">
+                        <span>Επειδή κάθε αποτυχημένη εγκατάσταση απενεργοποιεί τον έλεγχο ταυτότητας δύο παραγόντων</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q5" value="b">
+                        <span>Επειδή το σφάλμα εκτέλεσης μετατρέπει αυτόματα τις συνδέσεις σου σε μη κρυπτογραφημένες</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q5" value="c">
+                        <span>Επειδή ο εγκαταστάτης μπορεί να λειτούργησε ως Trojan που άφησε κρυφά spyware ενεργό στο σύστημα.</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q5" value="d">
+                        <span>Επειδή ο φυλλομετρητής αποθηκεύει τους κωδικούς σε κοινόχρηστο φάκελο μόλις κλείσει μια εφαρμογή</span>
+                    </label>
+                </div>
+            </div>
+            <div class="quiz-question" data-category="malware" data-correct="b"
+                data-explanation="Η απομόνωση των μολυσμένων συστημάτων περιορίζει την εξάπλωση του κακόβουλου λογισμικού, ενώ τα αποσυνδεδεμένα αντίγραφα ασφαλείας μπορούν να επιτρέψουν την ασφαλή επαναφορά των δεδομένων μετά την αντιμετώπιση της μόλυνσης.">
+                <h2>Μια μικρή επιχείρηση δέχεται επίθεση ransomware και τα αρχεία των υπολογιστών της κρυπτογραφούνται. 
+                    Ευτυχώς, διαθέτει αποσυνδεδεμένα αντίγραφα ασφαλείας (backups). 
+                    Ποια είναι η σημαντικότερη ενέργεια που μπορούν να κάνουν οι υπεύθυνοι;
+                </h2>
+                <div class="quiz-options">
+                    <label class="quiz-option">
+                        <input type="radio" name="q6" value="a">
+                        <span>Να πληρώσουν αμέσως τα λύτρα για να αποφύγουν κάθε καθυστέρηση.</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q6" value="b">
+                        <span>Να απομονώσουν τα επηρεασμένα συστήματα και να εξετάσουν την ασφαλή επαναφορά των δεδομένων από τα αντίγραφα ασφαλείας.</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q6" value="c">
+                        <span>Να συνεχίσουν να χρησιμοποιούν τους μολυσμένους υπολογιστές κανονικά.</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q6" value="d">
+                        <span>Να διαγράψουν όλα τα αντίγραφα ασφαλείας για να μην επηρεαστούν.</span>
+                    </label>
+                </div>
+            </div>
+            <div class="quiz-question" data-category="password-security" data-correct="c"
+                data-explanation="Η αύξηση του μήκους ενός τυχαίου κωδικού αυξάνει εκθετικά τους πιθανούς συνδυασμούς, δυσκολεύοντας σημαντικά τις επιθέσεις brute-force. Εξίσου σημαντικό είναι να μην είναι προβλέψιμος.">
+                <h2>Ποιος είναι ο σημαντικότερος παράγοντας για τη δημιουργία ενός ισχυρού κωδικού πρόσβασης;</h2>
+                <div class="quiz-options">
+                    <label class="quiz-option">
+                        <input type="radio" name="q7" value="a">
+                        <span>Η χρήση προσωπικών πληροφοριών, ώστε να μπορείς να τον θυμάσαι εύκολα.</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q7" value="b">
+                        <span>Η χρήση όσο το δυνατόν περισσότερων ειδικών χαρακτήρων</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q7" value="c">
+                        <span>Το επαρκές μήκος και η μη προβλεψιμότητα του κωδικού πρόσβασης.</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q7" value="d">
+                        <span>Η χρήση του ίδιου κωδικού σε πολλούς λογαριασμούς, ώστε να μην τον ξεχνάς.</span>
+                    </label>
+                </div>
+            </div>
+            <div class="quiz-question" data-category="password-security" data-correct="d"
+                data-explanation="Η αποθήκευση κωδικών σε ένα απροστάτευτο αρχείο σημειώσεων μπορεί να τους εκθέσει σε περίπτωση μη εξουσιοδοτημένης πρόσβασης. Ένας password manager προσφέρει ειδικούς μηχανισμούς ασφαλούς αποθήκευσης.">
+                <h2>Ένας χρήστης έχει διαφορετικό, τυχαίο κωδικό 16 χαρακτήρων για κάθε υπηρεσία, 
+                    αλλά τους κρατά σε ένα απλό αρχείο σημειώσεων στο κινητό του. 
+                    Ποιο είναι το βασικό κενό ασφαλείας αυτής της τακτικής;
+                </h2>
+                <div class="quiz-options">
+                    <label class="quiz-option">
+                        <input type="radio" name="q8" value="a">
+                        <span>Οι τυχαίοι χαρακτήρες χωρίς προσωπικά στοιχεία παραβιάζονται πιο εύκολα.</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q8" value="b">
+                        <span>Η αποθήκευση στη συσκευή ακυρώνει την προστασία δύο παραγόντων.</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q8" value="c">
+                        <span>Οι κωδικοί 16 χαρακτήρων λήγουν αυτόματα μετά από λίγες εβδομάδες.</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q8" value="d">
+                        <span>Οι κωδικοί αποθηκεύονται χωρίς ειδικό μηχανισμό ασφαλούς διαχείρισης και προστασίας της πρόσβασης.</span>
+                    </label>
+                </div>
+            </div>
+            <div class="quiz-question" data-category="password-security" data-correct="c"
+                data-explanation="Εάν διαρρεύσει ένας κωδικός πρόσβασης, οι επιτιθέμενοι μπορούν να δοκιμάσουν αυτοματοποιημένα τα ίδια στοιχεία σύνδεσης σε άλλες υπηρεσίες.">
+                <h2>Ποιος είναι ο βασικός κίνδυνος από τη χρήση του ίδιου κωδικού πρόσβασης σε πολλούς λογαριασμούς;</h2>
+                <div class="quiz-options">
+                    <label class="quiz-option">
+                        <input type="radio" name="q9" value="a">
+                        <span>Η δυσκολία απομνημόνευσης των κωδικών.</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q9" value="b">
+                        <span>Η αύξηση της πιθανότητας εμφάνισης τεχνικών προβλημάτων.</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q9" value="c">
+                        <span>Η παραβίαση ενός λογαριασμού μπορεί να οδηγήσει σε πρόσβαση και σε άλλους.</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q9" value="d">
+                        <span>Η αυτόματη απενεργοποίηση των λογαριασμών.</span>
+                    </label>
+                </div>
+            </div>
+            <div class="quiz-question" data-category="network-security" data-correct="d"
+                data-explanation="Σε μια επίθεση Evil Twin, ο επιτιθέμενος δημιουργεί ένα ψεύτικο σημείο πρόσβασης που μιμείται ένα νόμιμο δίκτυο, ώστε η δικτυακή κίνηση των συνδεδεμένων συσκευών να περνά από τον έλεγχό του.">
+                <h2>Πώς λειτουργεί ένα ψεύτικο hotspot σε δημόσιο χώρο όταν μιμείται το όνομα ενός νόμιμου ανοιχτού δικτύου;</h2>
+                <div class="quiz-options">
+                    <label class="quiz-option">
+                        <input type="radio" name="q10" value="a">
+                        <span>Δημιουργεί ξεχωριστό password manager για κάθε συνδεδεμένο χρήστη</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q10" value="b">
+                        <span>Αναγκάζει τον φυλλομετρητή να εγκαταστήσει αυτόματα ενημερώσεις ασφαλείας</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q10" value="c">
+                        <span>Εμποδίζει την πρόσβαση σε ιστοτόπους που χρησιμοποιούν κρυπτογράφηση</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q10" value="d">
+                        <span>Παρασύρει συσκευές να συνδεθούν σε αυτό αντί για το πραγματικό δίκτυο ώστε να παρακολουθείται η κίνηση</span>
+                    </label>
+                </div>
+            </div>
+            <div class="quiz-question" data-category="network-security" data-correct="a"
+                data-explanation="Η κρυπτογράφηση μιας σύνδεσης δεν προστατεύει τις υπόλοιπες συνδέσεις της συσκευής. Τα δεδομένα που μεταδίδονται μέσω HTTP χωρίς άλλη προστασία μπορούν να υποκλαπούν από τρίτους.">
+                <h2>Σε δημόσιο Wi-Fi, η εφαρμογή της τράπεζάς σου λειτουργεί με ασφάλεια, 
+                    αλλά στέλνεις έναν κωδικό μέσω μιας σελίδας χωρίς κρυπτογράφηση (http://). 
+                    Τι ισχύει για τα δεδομένα αυτής της φόρμας;
+                </h2>
+                <div class="quiz-options">
+                    <label class="quiz-option">
+                        <input type="radio" name="q11" value="a">
+                        <span>Η κρυπτογράφηση της τράπεζας δεν τα προστατεύει και μπορούν να υποκλαπούν στο δίκτυο.</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q11" value="b">
+                        <span>Ο φυλλομετρητής τα κρυπτογραφεί αυτόματα μόλις ανιχνεύσει δημόσιο Wi-Fi.</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q11" value="c">
+                        <span>Είναι ορατά μόνο στον διαχειριστή του ιστότοπου και σε κανέναν στο δίκτυο.</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q11" value="d">
+                        <span>Η αποστολή τους μπλοκάρεται αυτόματα από κάθε ανοιχτό σημείο πρόσβασης.</span>
+                    </label>
+                </div>
+            </div>
+            <div class="quiz-question" data-category="network-security" data-correct="b"
+                data-explanation="Ένα VPN δημιουργεί μια κρυπτογραφημένη σήραγγα μεταξύ της συσκευής και του διακομιστή VPN, περιορίζοντας τον κίνδυνο υποκλοπής στο τοπικό δίκτυο. Ωστόσο, δεν προστατεύει από όλες τις διαδικτυακές απειλές.">
+                <h2>Ποιο είναι το βασικό πλεονέκτημα της χρήσης ενός VPN κατά τη σύνδεση σε δημόσιο δίκτυο Wi-Fi;</h2>
+                <div class="quiz-options">
+                    <label class="quiz-option">
+                        <input type="radio" name="q12" value="a">
+                        <span>Αποτρέπει την εγκατάσταση οποιουδήποτε κακόβουλου λογισμικού.</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q12" value="b">
+                        <span>Κρυπτογραφεί τη δικτυακή κίνηση που διέρχεται από τη σήραγγα VPN, περιορίζοντας τον κίνδυνο υποκλοπής στο τοπικό δίκτυο.</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q12" value="c">
+                        <span>Εγγυάται ότι όλες οι ιστοσελίδες που επισκεπτόμαστε είναι αξιόπιστες.</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q12" value="d">
+                        <span>Αποτρέπει όλες τις επιθέσεις κοινωνικής μηχανικής.</span>
+                    </label>
+                </div>
+            </div>
+            <div class="quiz-navigation">
+                <button type="button" id="prev-question" disabled>
+                    ← Προηγούμενη
+                </button>
+
+                <button type="button" id="next-question">
+                    Επόμενη →
+                </button>
+
+                <button type="submit" id="submit-quiz" hidden>
+                    Ολοκλήρωση Quiz
+                </button>
+            </div>
+        </form>
+        <section id="quiz-results" hidden>
+            <h2>Αποτελέσματα Quiz</h2>
+            <div class="results-top">
+                <div id="quiz-score">
+                    <div class="score-header">
+                        <p id="results-percentage">75%</p>
+                        <p>Βαθμολογία</p>
+                    </div>
+                    <p id="results-feedback">feedback</p>
+                    <p id="results-correct-answers">Απάντησες σωστά σε 9 από τις 12 ερωτήσεις</p>
+                </div>
+                <div id="quiz-statistics">
+                    <div class="stat-card">
+                        <h3 id="total-questions">12</h3>
+                        <p>Ερωτήσεις</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 id="right-answers">9</h3>
+                        <p>Σωστές</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 id="wrong-answers">3</h3>
+                        <p>Λανθασμένες</p>
+                    </div>
+                </div>
+            </div>
+            <div id="category-results">
+                <h3>Απόδοση ανά κατηγορία</h3>
+                <div class="category-result" data-category="social-engineering">
+                    <div class="category-header">
+                        <h4>Social Engineering</h4>
+                        <p class="category-percentage">100%</p>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="category-fill"></div>
+                    </div>
+                    <div class="category-statistics">
+                        <p class="category-correct">3/3 σωστές</p>
+                        <p class="category-wrong">0 λάθη</p>
+                    </div>
+                </div>
+                <div class="category-result" data-category="malware">
+                    <div class="category-header">
+                        <h4>Malware</h4>
+                        <p class="category-percentage">67%</p>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="category-fill"></div>
+                    </div>
+                    <div class="category-statistics">
+                        <p class="category-correct">2/3 σωστές</p>
+                        <p class="category-wrong">1 λάθος</p>
+                    </div>
+                </div>
+                <div class="category-result" data-category="password-security">
+                    <div class="category-header">
+                        <h4>Password Security</h4>
+                        <p class="category-percentage">100%</p>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="category-fill"></div>
+                    </div>
+                    <div class="category-statistics">
+                        <p class="category-correct">3/3 σωστές</p>
+                        <p class="category-wrong">0 λάθη</p>
+                    </div>
+                </div>
+                <div class="category-result" data-category="network-security">
+                    <div class="category-header">
+                        <h4>Network security</h4>
+                        <p class="category-percentage">33%</p>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="category-fill"></div>
+                    </div>
+                    <div class="category-statistics">
+                        <p class="category-correct">1/3 σωστές</p>
+                        <p class="category-wrong">2 λάθη</p>
+                    </div>
+                </div>
+            </div>
+            <div class="results-navigation">
+                <button type="button" id="restart-quiz">
+                    Επανάληψη Quiz
+                </button>
+                <button type="button" id="review-quiz">
+                    Ανασκόπηση απαντήσεων
+                </button>
+            </div>
+        </section>
+        <section id="quiz-review" hidden>
+            <h2>Ανασκόπηση απαντήσεων</h2>
+            <div id="review-questions"></div>
+            <div class="results-navigation">
+                <button type="button" id="back-to-results">
+                    ← Επιστροφή στα αποτελέσματα
+                </button>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-info">
+                <p>
+                    Εκπαιδευτική ιστοσελίδα στο πλαίσιο
+                    του μαθήματος Ψηφιακές και Ήπιες Δεξιότητες.
+                </p>
+                <p>
+                    Δημοκρίτειο Πανεπιστήμιο Θράκης
+                </p>
+                <p>
+                    Ακαδημαϊκό έτος 2026-2027
+                </p>
+            </div>
+            <div class="footer-links">
+                <h3>Πληροφορίες</h3>
+                <a href="sources.html">Βιβλιογραφία</a>
+            </div>        
+        </div>
+        <div class="copyright">
+            <p>Εκπαιδευτική εργασία</p>
+        </div>    
+    </footer>
+</body>
+</html>

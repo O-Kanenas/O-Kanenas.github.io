@@ -1,0 +1,167 @@
+.intro {
+    text-align: center;
+    padding: 60px 20px;
+}
+.intro-icon {
+    width: 90px;
+    height: 90px;
+    margin: 0 auto 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.intro-icon img {
+    width: 60px;
+    height: 60px;
+}
+.intro h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+.intro h1 span {
+    color: var(--accent);
+}
+.intro p {
+    font-size: 18px;
+    max-width: 680px;
+    margin: 0 auto 30px;
+
+    color: var(--muted-text);
+}
+.main-button {
+    display: inline-block;
+    padding: 12px 25px;
+
+    background-color: var(--accent);
+    color: var(--background);
+    border-radius: 8px;
+
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+.main-button:hover {
+    background-color: #0369a1;
+    transform: translateY(-2px);
+}
+.learning-objectives {
+    padding: 30px;
+    margin-bottom: 50px;
+
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+}
+.objectives-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+.learning-objectives h2 {
+    font-size: 26px;
+    margin-bottom: 30px;
+}
+.objective {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+}
+.objective h3 {
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+.objective p {
+    font-size: 14px;
+
+    color: var(--muted-text);
+}
+.navigation {
+    text-align: center;
+}
+.navigation h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+.navigation > p {
+    margin-bottom: 30px;
+
+    color: var(--muted-text);
+}
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 20px;
+    gap: 15px;
+
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+
+    transition: transform 0.3s ease,
+                border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+.card .icon {
+    width: 65px;
+    height: 65px;
+}
+.card .icon img {
+    width: 35px;
+    height: 35px;
+}
+.card h3 {
+    font-size: 20px;
+}
+.card p {
+    font-size: 15px;
+
+    color: var(--muted-text);
+}
+.card span {
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: auto;
+
+    color: var(--accent);
+}
+.card:hover {
+    border-color: var(--accent);
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px var(--card-shadow);
+}
+.card:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+@media (max-width: 600px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .objectives-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .intro {
+        padding: 40px 10px;
+    }
+
+    .intro h1 {
+        font-size: 32px;
+    }
+
+    .intro p {
+        font-size: 16px;
+    }
+
+    .learning-objectives {
+        padding: 20px;
+    }
+}

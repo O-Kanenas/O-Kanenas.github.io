@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Threats – Διαδικτυακές απειλές</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/threats.css">
+    <script src="javascript/script.js" defer></script>
+    <script src="javascript/threats.js" defer></script>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">
+            <img src="images/logo.svg" alt="Αρχική σελίδα">
+        </a>
+        <nav>
+            <a href="threats.html">Απειλές</a>
+            <a href="quiz.html">Quiz</a>
+        </nav>
+        <button id="theme-toggle" type="button">
+            Light Mode
+        </button>
+    </header>
+    <main>
+        <section class="threats-intro">
+            <div class="threats-intro-icon">
+                <img src="images/threats.svg" alt="">
+            </div>            
+            <h1>Διαδικτυακές Απειλές</h1>
+            <p>
+                Γνώρισε τις βασικές απειλές του διαδικτύου,
+                μάθε πώς λειτουργούν και ανακάλυψε
+                τρόπους προστασίας.
+            </p>
+        </section>
+        <section class="threats-categories">
+            <h2>Κατηγορίες απειλών</h2>
+            <div class="threats-grid">
+                <button type="button" class="threat-card active" data-target="social-engineering">
+                    <span class="icon purple">
+                        <img src="images/social.svg" alt="">
+                    </span>
+                    <span class="threat-card-title">Social Engineering</span>
+                    <span class="threat-card-description">
+                        Εξαπάτηση και χειραγώγηση χρηστών.
+                    </span>
+                    <span class="threat-card-link">Μάθε περισσότερα ↓</span>
+                </button>
+                <button type="button" class="threat-card" data-target="malware"> 
+                    <span class="icon red">
+                        <img src="images/malware.svg" alt="">
+                    </span>
+                    <span class="threat-card-title">Malware</span>
+                    <span class="threat-card-description">Κακόβουλο λογισμικό που βλάπτει συσκευές.</span>
+                    <span class="threat-card-link">Μάθε περισσότερα ↓</span>
+                </button>
+                <button type="button" class="threat-card" data-target="password-security">
+                    <span class="icon blue">
+                        <img src="images/password.svg" alt="">
+                    </span>
+                    <span class="threat-card-title">Ασφάλεια Κωδικών</span>
+                    <span class="threat-card-description">Προστασία των κωδικών πρόσβασης.</span>
+                    <span class="threat-card-link">Μάθε περισσότερα ↓</span>
+                </button>
+                <button type="button" class="threat-card" data-target="network-security">
+                    <span class="icon green">
+                        <img src="images/network.svg" alt="">
+                    </span>
+                    <span class="threat-card-title">Ασφάλεια Δικτύου</span>
+                    <span class="threat-card-description">Προστασία των δικτύων από επιθέσεις.</span>
+                    <span class="threat-card-link">Μάθε περισσότερα ↓</span>
+                </button>
+            </div>
+        </section>
+        <div class="threat-content">
+            <div class="threat-progress">
+                <p id="progress-text">Ενότητα 1 από 4</p>
+                <div class="progress-bar">
+                    <div id="progress-fill"></div>
+                </div>
+            </div>
+            <section id="social-engineering" class="threat-section active">
+                <div class="threat-heading">
+                    <div class="icon purple">
+                        <img src="images/social.svg" alt="">
+                    </div>
+                    <div>
+                        <h2>Social Engineering</h2>
+                        <p>Κοινωνική μηχανική</p>
+                    </div>
+                </div>
+                <div class="threat-description">
+                    <h3>Τι είναι;</h3>
+                    <p>
+                        Η κοινωνική μηχανική χαρακτηρίζεται μερικές φορές
+                        ως «ανθρώπινο χάκινγκ» (Human Hacking), επειδή
+                        εκμεταλλεύεται την ανθρώπινη ψυχολογία και τα
+                        ανθρώπινα λάθη αντί για τεχνικές ευπάθειες.
+                    </p>
+                    <p>
+                        Αντί να εκμεταλλεύεται τεχνικά κενά ασφαλείας,
+                        εκμεταλλεύεται την εμπιστοσύνη, τον φόβο,
+                        την περιέργεια και την αίσθηση του επείγοντος.
+                        Στόχος είναι η απόσπαση ευαίσθητων πληροφοριών
+                        ή η παραπλάνηση του χρήστη.
+                    </p>
+                    <p>
+                        Το <strong>Spear Phishing</strong> είναι μια
+                        στοχευμένη μορφή phishing, η οποία αξιοποιεί
+                        πληροφορίες για συγκεκριμένα άτομα ή ομάδες,
+                        ώστε τα παραπλανητικά μηνύματα να φαίνονται
+                        πιο πειστικά.
+                    </p>
+                </div>
+                <div class="threat-details">
+                    <div class="warning-signs">
+                        <h3>Προειδοποιητικά σημάδια</h3>
+                        <ul>
+                            <li>
+                                <strong>Πλαστοπροσωπία:</strong>
+                                Μηνύματα που φαίνεται να προέρχονται
+                                από γνωστούς οργανισμούς.
+                            </li>
+
+                            <li>
+                                <strong>Πίεση χρόνου:</strong>
+                                Απαιτήσεις για άμεση δράση.
+                            </li>
+
+                            <li>
+                                <strong>Ψεύτικα προβλήματα ή έπαθλα:</strong>
+                                Υποσχέσεις χρημάτων ή απειλές.
+                            </li>
+
+                            <li>
+                                <strong>Αιτήματα ευαίσθητων στοιχείων:</strong>
+                                Κωδικοί πρόσβασης, PIN και κωδικοί επαλήθευσης.
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="protection-tips">
+                        <h3>Τρόποι προστασίας</h3>
+                        <ul>
+                            <li>Μην κοινοποιείς ευαίσθητα δεδομένα
+                                σε απρόσμενα μηνύματα.</li>
+
+                            <li>Μην υποκύπτεις στην πίεση για άμεση δράση.</li>
+
+                            <li>Επαλήθευσε τον αποστολέα μέσω επίσημων πηγών.</li>
+
+                            <li>Ενεργοποίησε την επαλήθευση δύο παραγόντων (2FA).</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="threat-example">
+                    <h3>Πρακτικό παράδειγμα – Phishing</h3>
+                    <p>
+                        Λαμβάνεις ένα email που φαίνεται να προέρχεται
+                        από την τράπεζά σου και αναφέρει ότι ο λογαριασμός
+                        σου θα απενεργοποιηθεί εντός 24 ωρών.
+                    </p>
+                    <p>
+                        Το μήνυμα σε καλεί να ακολουθήσεις έναν σύνδεσμο
+                        και να εισαγάγεις τους κωδικούς πρόσβασής σου
+                        σε έναν ψεύτικο ιστότοπο.
+                    </p>
+                    <p>
+                        <strong>Τι πρέπει να κάνεις:</strong>
+                        Μην ανοίξεις τον σύνδεσμο. Επισκέψου απευθείας
+                        τον επίσημο ιστότοπο της τράπεζας.
+                    </p>
+                </div>
+            </section>
+            <section id="malware" class="threat-section">
+                <div class="threat-heading">
+                    <div class="icon red">
+                        <img src="images/malware.svg" alt="">
+                    </div>
+                    <div>
+                        <h2>Malware</h2>
+                        <p>Κακόβουλο λογισμικό</p>
+                    </div>
+                </div>
+                <div class="threat-description">
+                    <h3>Τι είναι;</h3>
+                    <p>
+                        Malware ονομάζεται το λογισμικό που έχει σχεδιαστεί για να προκαλεί ζημιές, 
+                        να κλέβει πληροφορίες ή να αποκτά μη εξουσιοδοτημένη πρόσβαση σε συσκευές και δίκτυα.
+                    </p>
+                    <p>
+                       Μπορεί να χρησιμοποιηθεί για κλοπή δεδομένων, 
+                       εκβιασμό ή εκμετάλλευση της υπολογιστικής ισχύος μιας συσκευής. 
+                    </p>
+                    <p>Συνηθισμένες μορφές κακόβουλου λογισμικού είναι:</p>
+                    <ul>
+                        <li>
+                            <strong>Trojan:</strong> Κακόβουλο λογισμικό
+                            που παρουσιάζεται ως χρήσιμο πρόγραμμα ή
+                            κρύβεται μέσα σε νόμιμο λογισμικό.
+                        </li>
+                        <li>
+                            <strong>Spyware:</strong> Κακόβουλο λογισμικό
+                            που συλλέγει κρυφά ευαίσθητες πληροφορίες,
+                            όπως κωδικούς πρόσβασης και προσωπικά δεδομένα.
+                        </li>
+                        <li>
+                            <strong>Ransomware:</strong> Κακόβουλο λογισμικό
+                            που περιορίζει την πρόσβαση σε συστήματα ή
+                            δεδομένα και απαιτεί την καταβολή λύτρων.
+                        </li>
+                    </ul>
+                </div>
+                <div class="threat-details">
+                    <div class="warning-signs">
+                        <h3>Προειδοποιητικά σημάδια</h3>
+                        <ul>
+                            <li>Ξαφνική επιβράδυνση και υπερθέρμανση.</li>
+                            <li>Εμφάνιση άγνωστων εφαρμογών.</li>
+                            <li>Εξαφάνιση ή κλείδωμα αρχείων.</li>
+                            <li>Ασυνήθιστη κατανάλωση μπαταρίας.</li>
+                        </ul>
+                    </div>
+                    <div class="protection-tips">
+                        <h3>Τρόποι προστασίας</h3>
+                        <ul>
+                            <li>Τακτικές ενημερώσεις λογισμικού.</li>
+                            <li>
+                                Τακτική δημιουργία αντιγράφων ασφαλείας
+                                και αποθήκευσή τους σε μέσα που μπορούν
+                                να αποσυνδεθούν από το δίκτυο.
+                            </li>
+                            <li>Λήψη αρχείων από επίσημες πηγές.</li>
+                            <li>Χρήση antivirus.</li>
+                            <li>
+                                Σε περίπτωση μόλυνσης, αποσύνδεση των
+                                επηρεασμένων συσκευών από το δίκτυο για
+                                τον περιορισμό της εξάπλωσης του κακόβουλου
+                                λογισμικού και ασφαλής επαναφορά των δεδομένων
+                                μετά την αντιμετώπιση της μόλυνσης.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="threat-example">
+                    <h3>Πρακτικό παράδειγμα – Trojan & Spyware</h3>
+                    <p> Κατεβάζεις μια δωρεάν παραβιασμένη έκδοση ενός προγράμματος. 
+                        Το αρχείο εγκατάστασης περιέχει ένα Trojan, 
+                        το οποίο εγκαθιστά κρυφά spyware που καταγράφει τους κωδικούς πρόσβασής σου.
+                    </p>
+                </div>   
+            </section>
+            <section id="password-security" class="threat-section">
+                <div class="threat-heading">
+                    <div class="icon blue">
+                        <img src="images/password.svg" alt="">
+                    </div>
+                    <div>
+                        <h2>Password Security</h2>
+                        <p>Ασφάλεια κωδικών</p>
+                    </div>
+                </div>
+                <div class="threat-description">
+                    <h3>Τι είναι;</h3>
+                    <p> Η ασφάλεια κωδικών περιλαμβάνει τις πρακτικές και τις τεχνολογίες που χρησιμοποιούνται 
+                        για τη δημιουργία, αποθήκευση και προστασία των κωδικών πρόσβασης.
+                    </p>
+                    <p>
+                        Οι επιτιθέμενοι μπορούν να δοκιμάζουν πολλούς πιθανούς κωδικούς (brute-force) 
+                        ή να χρησιμοποιούν κωδικούς που έχουν ήδη διαρρεύσει (credential stuffing).
+                    </p>
+                </div>
+                <div class="threat-details">
+                    <div class="warning-signs">
+                        <h3>Επικίνδυνες συνήθειες</h3>
+                        <ul>
+                            <li>Σύντομοι και προβλέψιμοι κωδικοί.</li>
+                            <li>Χρήση προσωπικών στοιχείων.</li>
+                            <li>Επαναχρησιμοποίηση κωδικών.</li>
+                            <li>Μη ασφαλής αποθήκευση κωδικών.</li>
+                        </ul>
+                    </div>
+                    <div class="protection-tips">
+                        <h3>Τρόποι προστασίας</h3>
+                        <ul>
+                            <li>Μεγάλοι και μοναδικοί κωδικοί.</li>
+                            <li>Χρήση φράσεων πρόσβασης.</li>
+                            <li>
+                                Χρήση διαχειριστή κωδικών (Password Manager)
+                                για τη δημιουργία ισχυρών κωδικών και την
+                                αποθήκευσή τους σε κρυπτογραφημένη μορφή,
+                                αντί της χρήσης απροστάτευτων αρχείων.
+                            </li>
+                            <li>Έλεγχος για διαρροές δεδομένων.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="threat-example">
+                    <h3>Πρακτικό παράδειγμα – Credential Stuffing</h3>
+                    <p> Χρησιμοποιείς τον ίδιο κωδικό σε ένα ηλεκτρονικό κατάστημα και στο προσωπικό σου email. 
+                        Αν το κατάστημα υποστεί παραβίαση, οι επιτιθέμενοι μπορούν να δοκιμάσουν τον κωδικό 
+                        που διέρρευσε και στον λογαριασμό email σου.
+                    </p>
+                </div>
+            </section>
+            <section id="network-security" class="threat-section">
+                <div class="threat-heading">
+                    <div class="icon green">
+                        <img src="images/network.svg" alt="">
+                    </div>
+                    <div>
+                        <h2>Network Security</h2>
+                        <p>Ασφάλεια δικτύου</p>
+                    </div>
+                </div>
+                <div class="threat-description">
+                    <h3>Τι είναι;</h3>
+                    <p>Η ασφάλεια δικτύου αφορά την προστασία των δεδομένων κατά τη μεταφορά τους μεταξύ συσκευών και δικτύων.</p>
+                    <p> Η μη κρυπτογραφημένη επικοινωνία μπορεί να υποκλαπεί, 
+                        ιδιαίτερα σε μη αξιόπιστα δημόσια δίκτυα Wi-Fi. 
+                        Η κρυπτογράφηση συμβάλλει στην προστασία αυτών των δεδομένων.
+                    </p>
+                    <p>
+                        Το <strong>HTTPS</strong> προστατεύει τα δεδομένα
+                        που ανταλλάσσονται μεταξύ του φυλλομετρητή
+                        και του ιστοτόπου μέσω κρυπτογράφησης.
+                        Αντίθετα, κατά τη χρήση του απλού HTTP,
+                        τα δεδομένα μπορούν να υποκλαπούν.
+                        Η χρήση HTTPS δεν εγγυάται ότι ένας
+                        ιστότοπος είναι αξιόπιστος.
+                    </p>
+                    <p>
+                        Ένα <strong>VPN (Virtual Private Network)</strong>
+                        δημιουργεί μια κρυπτογραφημένη σύνδεση μεταξύ
+                        της συσκευής και του διακομιστή VPN, προστατεύοντας
+                        τα δεδομένα που διέρχονται από αυτήν.
+                        Ωστόσο, δεν προστατεύει από όλες τις
+                        διαδικτυακές απειλές.
+                    </p>
+                </div>
+                <div class="threat-details">
+                    <div class="warning-signs">
+                        <h3>Προειδοποιητικά σημάδια</h3>
+                        <ul>
+                            <li>Άγνωστα δημόσια δίκτυα Wi-Fi.</li>
+                            <li>Δίκτυα με πανομοιότυπα ονόματα.</li>
+                            <li>Ύποπτα αιτήματα εγκατάστασης αρχείων ή πιστοποιητικών.</li>
+                        </ul>
+                    </div>
+                    <div class="protection-tips">
+                        <h3>Τρόποι προστασίας</h3>
+                        <ul>
+                            <li>Χρήση ιστοσελίδων με HTTPS.</li>
+                            <li>Χρήση αξιόπιστου VPN.</li>
+                            <li>Απενεργοποίηση αυτόματης σύνδεσης στο Wi-Fi.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="threat-example">
+                    <h3>Πρακτικό παράδειγμα – Ψεύτικο Wi-Fi</h3>
+                    <p> Συνδέεσαι σε ένα δίκτυο Wi-Fi που έχει το ίδιο όνομα με εκείνο μιας καφετέριας, 
+                        αλλά έχει δημιουργηθεί από έναν επιτιθέμενο. 
+                        Αν μεταφέρεις μη κρυπτογραφημένα δεδομένα, υπάρχει κίνδυνος υποκλοπής τους.
+                    </p>
+                </div>
+            </section>
+            <div class="threat-navigation">
+                <button type="button" id="prev-threat" disabled>
+                    ← Προηγούμενη
+                </button>
+                <button type="button" id="next-threat">
+                    Επόμενη →
+                </button>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-info">
+                <p>
+                    Εκπαιδευτική ιστοσελίδα στο πλαίσιο
+                    του μαθήματος Ψηφιακές και Ήπιες Δεξιότητες.
+                </p>
+                <p>
+                    Δημοκρίτειο Πανεπιστήμιο Θράκης
+                </p>
+                <p>
+                    Ακαδημαϊκό έτος 2026-2027
+                </p>
+            </div>
+            <div class="footer-links">
+                <h3>Πληροφορίες</h3>
+                <a href="sources.html">Βιβλιογραφία</a>
+            </div>        
+        </div>
+        <div class="copyright">
+            <p>Εκπαιδευτική εργασία</p>
+        </div>    
+    </footer>
+</body>
+</html>
